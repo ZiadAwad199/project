@@ -27,6 +27,10 @@
     <label class="form-label">رسالة مرفقة</label>
     <textarea name="cover_letter" class="form-control" required></textarea>
   </div>
+  {{-- // اضافه رقم هاتف  --}}
+  <div class="mb-3">
+    <label class="form-label">رقم الهاتف</label>
+    <input type="text" name="phone_number" class="form-control" required>
 
   <div class="mb-3">
     <label class="form-label">ارفع سيرتك الذاتية (PDF/DOC)</label>
